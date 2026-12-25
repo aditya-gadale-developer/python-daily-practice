@@ -1,0 +1,19 @@
+def Addition(No1,No2):
+    Result = None
+    Result = No1 + No2
+    return Result
+
+def main():
+    Ans = Addition(10,11)
+    print("the Addition is : ",Ans)
+
+    Ans = Addition(10.2,11.5)
+    print(Ans)
+
+    Ans = Addition("jay","Ganesh")
+    print(Ans)
+
+
+
+if __name__=="__main__":
+    main()
